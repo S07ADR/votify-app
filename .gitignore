@@ -1,0 +1,10 @@
+### GLOBAL ###
+.claude/settings.local.json
+.idea
+.vscode
+*.iws
+*.iml
+*.ipr
+backend/.env
+backend/src/main/resources/application-local.properties
+.vercel
